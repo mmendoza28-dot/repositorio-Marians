@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portafolio / Hoja de Vida – Mariana Mendoza</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar">
+    <div class="logo">Eva</div>
+    <ul class="menu">
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#sobre">Sobre mí</a></li>
+      <li><a href="#servicios">Servicios</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+    <a class="btn" href="#contacto">Contáctame</a>
+  </nav>
+
+  <!-- HERO / BANNER (imagen 1980x550 como background) -->
+  <header id="inicio" class="banner">
+    <div class="banner-texto">
+      <h1>Explora mis diseños, creatividad y un mundo diferente</h1>
+      <p>Conoce mas sobre el Marketing, campañas, fotografia y mucho mas.</p>
+      <div class="cta-group">
+        <a class="btn-primario" href="#proyectos">Ver proyectos</a>
+        <a class="btn-secundario" href="#sobre">Sobre mí</a>
+      </div>
+    </div>
+  </header>
+  <main>
+
+    <!-- SOBRE MÍ -->
+    <section id="sobre" class="container panel">
+      <h2>Perfil</h2>
+      <p>
+      Estudiante de Publicidad y Marketing Digital enfocada en la creación de campañas y fotografía publicitaria para fortalecer la comunicación de marcas en entornos digitales.
+      </p>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section id="servicios" class="container panel">
+      <h2>Mis Servicios</h2>
+      <div class="tarjetas">
+        <article class="card">
+          <h3>Fotografia</h3>
+          <p>En base a fotos de producto, de personas, con buen contraste y luz.</p>
+        </article>
+        <article class="card">
+          <h3>Branding</h3>
+          <p>Construyo identidades visuales coherentes y memorables con guías de estilo completas.</p>
+        </article>
+        <article class="card">
+          <h3>Investigacion</h3>
+          <p>Estrategias que potencian el alcance y la conversión en redes sociales.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- HABILIDADES (TABLA) -->
+    <section class="container panel">
+      <h2>Habilidades y Herramientas</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Habilidad</th>
+            <th>Nivel</th>
+            <th>Experiencia</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Fotografia</td>
+            <td>Avanzado</td>
+            <td>1 año</td>
+          </tr>
+          <tr>
+            <td>Photoshop / Illustrator</td>
+            <td>Intermedio</td>
+            <td>1 año</td>
+          </tr>
+          <tr>
+            <td>Edicion</td>
+            <td>Avanzado/td>
+            <td>1 año</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- PROYECTOS (EJEMPLO CON IMÁGENES Y LISTA) -->
+    <section id="proyectos" class="container panel">
+      <h2>Proyectos</h2>
+      <div class="grid">
+        <article class="card">
+          <img src="img/Captura de pantalla 2026-03-11 232244.jpg" alt="Miniatura del Proyecto 1">
+          <div class="card-content">
+            <h3>Proyecto 1 – Infografia</h3>
+            <ol>
+              <li>Investigacion ajolote.</li>
+              <li>Prototipo de alta fidelidad.</li>
+              <li>Infografia.</li>
+            </ol>
+          </div>
+        </article>
+        <article class="card">
+          <img src="img/Captura de pantalla 2026-03-11 232333.jpg" alt="Miniatura del Proyecto 2">
+          <div class="card-content">
+            <h3>Proyecto 2 – Diseño </h3>
+            <ol>
+              <li>Diseño.</li>
+              <li>Infografia.</li>
+              <li>Ilustracion.</li>
+            </ol>
+          </div>
+        </article>
+        <article class="card">
+          <img src="img/f1827776.jpg" alt="Miniatura del Proyecto 3">
+          <div class="card-content">
+            <h3>Proyecto 3 – Fotografia</h3>
+            <ol>
+              <li>Contraste y color.</li>
+              <li>Elemento gafas.</li>
+              <li>Uso de encuadres.</li>
+            </ol>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACTO + REDES -->
+    <section id="contacto" class="container panel">
+      <h2>Contáctame</h2>
+      <form class="contact-form">
+        <div class="field">
+          <label for="nombre">Nombre</label>
+          <input id="nombre" type="text" placeholder="Tu nombre completo" required />
+        </div>
+
+        <div class="field">
+          <label for="email">Correo</label>
+          <input id="email" type="email" placeholder="tunombre@correo.com" required />
+        </div>
+
+        <div class="field full">
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" rows="4" placeholder="Escribe tu mensaje..." required></textarea>
+        </div>
+
+        <div class="actions">
+          <button type="submit" class="btn-primario">Enviar</button>
+        </div>
+      </form>
+
+      <div class="redes">
+        <a class="social fb" href="#" aria-label="Facebook">Facebook</a>
+        <a class="social ig" href="#" aria-label="Instagram">Instagram</a>
+        <a class="social tk" href="#" aria-label="TikTok">TikTok</a>
+        <a class="social be" href="#" aria-label="Behance">Behance</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    © <span id="year"></span> Portafolio Mariana Mendoza. Todos los derechos reservados.
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
